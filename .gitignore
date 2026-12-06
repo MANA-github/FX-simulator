@@ -1,0 +1,12 @@
+/.venv/
+/data/
+/docs/
+/logs/
+__pycache__/
+*.pyc
+
+# フォワードテストの記録（毎日変わる・Yahoo の価格データを含む）
+/forward/
+/forward_old_*/
+
+CLAUDE.md

@@ -1,0 +1,42 @@
+{
+  "symbol": "USDJPY=X",
+  "pair_name": "USD/JPY",
+  "interval": "1h",
+  "period": "730d",
+
+  "initial_balance_jpy": 100000,
+  "trade_units": 1000,
+  "min_trade_units": 1000,
+  "max_leverage": 25,
+  "max_effective_leverage": 3,
+  "losscut_level_pct": 100,
+  "pip_size": 0.01,
+  "spread_pips": 0.3,
+
+  "stop_loss_pips": 30,
+  "take_profit_pips": 60,
+  "max_hold_bars": 24,
+
+  "stop_mode": "fixed",
+  "atr_period": 14,
+  "sl_atr_mult": 1.5,
+  "tp_atr_mult": 3.0,
+  "min_ev_atr": 0.1,
+
+  "label_mode": "barrier",
+  "external_symbols": [],
+  "train_pairs": {},
+  "min_ev_pips": 2.0,
+
+  "horizon_bars": 4,
+  "buy_threshold": 0.56,
+  "sell_threshold": 0.44,
+
+  "min_train_bars": 1500,
+  "train_window_bars": 4000,
+  "retrain_every_bars": 240,
+  "random_seed": 42,
+
+  "holdout_start": "2026-05-01",
+  "random_baseline_runs": 200
+}
